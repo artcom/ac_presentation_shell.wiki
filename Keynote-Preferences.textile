@@ -1,5 +1,3 @@
-h1. Recommended Keynote Preferences
-
 For best results the Keynotes managed with ACShell should be created with these preference settings:
 
 * General:
