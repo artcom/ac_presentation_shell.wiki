@@ -15,4 +15,25 @@ bc. pr-editor@host.example.com:/srv/keynote_library
 During setup the users will generate SSH keys (unless they already have one) and email the public key to the administrator of the library. The library's administrator will add the key to the _~/.ssh/authorized_keys_ file of either the read or the write user. That's it.
 
 h3. mDNS/zeroconf/Bonjour Setup
-Because dealing with the rsync sources and email addresses is cumbersome and error prone we added auto-discovery using avahi (or any other mDNS server).
+
+Because dealing with the rsync sources and email addresses is cumbersome and error prone we added auto-discovery using avahi (or any other mDNS server). To set this up create a file _/etc/avahi/services/keynote_library.service_. This is a XML file containing the auto-discovery information:
+
+bc. <?xml version="1.0" standalone='no'?><!--*-nxml-*-->
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<service-group>
+    <name>Our Keynote Library</name>
+    <service>
+        <type>_acshell._tcp</type>
+        <port>22</port>
+        <txt-record>administrator=admins@example.com</txt-record>
+        <txt-record>readUser=pr-reader</txt-record>
+        <txt-record>writeUser=pr-editor</txt-record>
+        <txt-record>rsyncPath=/srv/keynote_library</txt-record>
+        <txt-record>keyRequestEmailSubject=Keynote Library Subscription</txt-record>
+        <txt-record>keyRequestEmailBody=Hello,
+I need access to the keynote library '%n'.
+Here is my public key:
+
+        </txt-record>
+    </service>
+</service-group>
