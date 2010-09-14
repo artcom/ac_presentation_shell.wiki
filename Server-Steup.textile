@@ -33,7 +33,6 @@ bc. <?xml version="1.0" standalone='no'?><!--*-nxml-*-->
         <txt-record>keyRequestEmailBody=Hello,
 I need access to the keynote library '%n'.
 Here is my public key:
-
         </txt-record>
     </service>
 </service-group>
