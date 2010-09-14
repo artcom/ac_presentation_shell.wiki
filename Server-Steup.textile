@@ -6,13 +6,11 @@ ACShell does not have any custom server-side components. Instead it uses existin
 
 To setup a server create two accounts e.g. _pr-reader_ and _pr-editor_. As the names suggest one is used for read access and the other one is used to write to library. Now create a directory owned by the _pr-editor_ user (e.g. _keynote_library_). Make sure you have plenty of disk space, because the keynotes are usually quite big. If you don't need or want bonjour auto-discovery that's basically it. Users of the library will enter a rsync source into the _Rsync Source_ text field in ACShells setup assistant. This might look like this:
 
-bq.
-pr-reader@host.example.com:/srv/keynote_libarary
+bc. pr-reader@host.example.com:/srv/keynote_libarary
 
 or for write access:
 
-bq.
-pr-editor@host.example.com:/srv/keynote_library
+bc. pr-editor@host.example.com:/srv/keynote_library
 
 During setup the users will generate SSH keys (unless they already have one) and email the public key to the administrator of the library. The library's administrator will add the key to the _~/.ssh/authorized_keys_ file of either the read or the write user. That's it.
 
