@@ -1,0 +1,8 @@
+h1. FAQ
+
+h3. Q: How do I enable the editing features?
+The editing features are enabled using the following command:
+
+bc. $ defaults write de.artcom.ACShell editingEnabled -bool true
+
+Please note, that just enabling the editing features is not enough. You also need write access to the library. Talk to your admins to get the required permissions.
