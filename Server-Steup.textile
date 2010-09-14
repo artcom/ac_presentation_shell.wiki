@@ -36,3 +36,7 @@ Here is my public key:
         </txt-record>
     </service>
 </service-group>
+
+Seen the %n format tag? It will expand to the name of the library. 
+
+Now, send a SIGHUP to _avahi-daemon_ and the library will show up in the setup assistant. The rsync source is auto-detected and the email already contains all required information except the public key.
