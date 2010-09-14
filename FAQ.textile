@@ -1,5 +1,3 @@
-h1. FAQ
-
 h3. Q: How do I enable the editing features?
 
 The editing features are enabled using the following command:
