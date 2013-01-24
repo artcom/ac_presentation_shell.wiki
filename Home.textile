@@ -1,7 +1,7 @@
-Welcome to the ac_presentation_shell wiki!
+Welcome to the ACShell Wiki!
 
 Here you can find out how to:
 
-* "Configure your Keynote application to work with ACShell":wiki/Keynote-Preferences
+* "Configure Keynote to work with ACShell":wiki/Keynote-Preferences
 * "Enable editor mode":wiki/FAQ
 * "Setup your presentation server":wiki/Server-Setup
