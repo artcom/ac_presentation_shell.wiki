@@ -38,3 +38,9 @@ Here is my public key:
 </service-group>
 
 Now, send a SIGHUP to _avahi-daemon_ and the library will show up in the setup assistant. The rsync source is auto-detected and the email already contains all required information except the public key.
+
+If your server running _avahi-daemon_ has multiple IP addresses or doens't host the files itself, you can add the following line containing the correct server hostname to your service definition:
+```
+<host-name>myserver.mydomain</host-name>
+```
+
