@@ -2,13 +2,4 @@ For best results the Keynotes managed with ACShell should be created with these 
 
 * General:
 ** Saving:
-*** Back up previous version: *off*
-*** Save new documents as packages: *on*
-
-h3. Backups: *off*
-
-This is only relevant for those that have the editing features enabled. Leaving it on causes Keynote to write a backup copy to the library each time the Keynote is changed. This pollutes the presentation library and causes unnecessary network traffic and slow synchronization. 
-
-h3. Save new documents as packages: *on*
-
-Turning this on causes keynote to store the presentation as a directory instead of a file. This helps _a lot_ with  synchronization. If this setting is off fixing a typo causes a full upload of the whole presentation including all media data (HD movies, just everything). With this setting enabled, fixing a typo only affects one (small) file and synchronization remains fast and efficient. If you have existing keynotes that are saved as monolithic files it might be worth the effort to rebuild them from scratch and save them as packages. Both, the users and the admins will be greatful.
+*** Embed copies of audio and movies in documents: *on*
