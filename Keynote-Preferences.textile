@@ -1,5 +1,0 @@
-For best results the Keynotes managed with ACShell should be created with these preference settings:
-
-* General:
-** Saving:
-*** Embed copies of audio and movies in documents: *on*
