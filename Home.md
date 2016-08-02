@@ -90,3 +90,9 @@ When you start ACShell the Setup Assistant will offer installation via Bonjour. 
 Presentations: `~/Library/Application Support/AC Shell/acshell_library`
 Library Settings: `~/Library/Application Support/AC Shell/settings`
 Application Settings, role (reader, editor), server url: `~/Library/Preferences/de.artcom.ACShell.plist`
+
+## Known Issues
+
+### Application stored IP address when discovered via Bonjour
+
+Currently ACShell stores the IP address of the Presentation Server instead of the DNS name. Be aware of this when changing your IT infrastructure.
