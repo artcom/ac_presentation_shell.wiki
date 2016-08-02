@@ -46,7 +46,7 @@ or for write access:
 
 During setup the users will generate SSH keys (unless they already have one) and email the public key to the administrator of the library. The library's administrator will add the key to the `~/.ssh/authorized_keys` file of either the read or the write user. That's it.
 
-## Setup Your Presentation Server for use with mDNS/zeroconf/Bonjour Setup
+## Setup Your Presentation Server for use with Bonjour
 
 Because dealing with the rsync sources and email addresses is cumbersome and error prone we added auto-discovery using avahi (or any other mDNS server). To set this up create a file `/etc/avahi/services/keynote_library.service`. This is a XML file containing the auto-discovery information:
 
@@ -79,7 +79,7 @@ If your server running `avahi-daemon` has multiple IP addresses or doens't host 
 <host-name>myserver.mydomain</host-name>
 ```
 
-### Configure ACShell using mDNS/zeroconf/Bonjour Setup
+### Configure ACShell using Bonjour
 
 When you start ACShell the Setup Assistant will offer installation via Bonjour. Just select the server recommended by the IT department. 
 
