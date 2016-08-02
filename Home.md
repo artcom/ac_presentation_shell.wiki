@@ -24,7 +24,7 @@ $ defaults write de.artcom.ACShell editingEnabled -bool false
 
 This setting will be stored in `~/Library/Preferences/de.artcom.ACShell`. Just in case you need to get rid of them.
 
-## Setup your presentation server
+## Setup Your Presentation Server for Manual Configuration
 
 ACShell does not have any custom server-side components. Instead it uses existing technology to do the job, namely:
 
@@ -32,7 +32,11 @@ ACShell does not have any custom server-side components. Instead it uses existin
 * ssh to authenticate users and as rsyncs transport layer
 * avahi to support automatic discovery of local libraries (optional)
 
-To setup a server create two accounts, e.g. `pr-reader` and `pr-editor`. As the names suggest one is used for read access and the other one is used to write to library. Now create a directory owned by the `pr-editor_ user` (e.g. `/srv/keynote_library`). Make sure you have plenty of disk space, because the keynotes are usually quite big. If you don't need or want bonjour auto-discovery that's basically it. Users of the library will enter a rsync source into the **Rsync Source** text field in ACShells setup assistant. This might look like this:
+To setup a server create two accounts, e.g. `pr-reader` and `pr-editor`. As the names suggest one is used for read access and the other one is used to write to library. Now create a directory owned by the `pr-editor_ user` (e.g. `/srv/keynote_library`). Make sure you have plenty of disk space, because the keynotes are usually quite big. If you don't need or want bonjour auto-discovery that's basically it.
+
+### Configure ACShell manually
+
+Users of the library will enter a rsync source into the **Rsync Source** text field in ACShells setup assistant. This might look like this:
 
 `pr-reader@host.example.com:/srv/keynote_libarary`
 
@@ -42,7 +46,7 @@ or for write access:
 
 During setup the users will generate SSH keys (unless they already have one) and email the public key to the administrator of the library. The library's administrator will add the key to the `~/.ssh/authorized_keys` file of either the read or the write user. That's it.
 
-### mDNS/zeroconf/Bonjour Setup
+## Setup Your Presentation Server for use with mDNS/zeroconf/Bonjour Setup
 
 Because dealing with the rsync sources and email addresses is cumbersome and error prone we added auto-discovery using avahi (or any other mDNS server). To set this up create a file `/etc/avahi/services/keynote_library.service`. This is a XML file containing the auto-discovery information:
 
@@ -74,3 +78,15 @@ If your server running `avahi-daemon` has multiple IP addresses or doens't host 
 ```
 <host-name>myserver.mydomain</host-name>
 ```
+
+### Configure ACShell using mDNS/zeroconf/Bonjour Setup
+
+When you start ACShell the Setup Assistant will offer installation via Bonjour. Just select the server recommended by the IT department. 
+
+## Technical Things
+
+### Where is all information stored?
+
+Presentations: `~/Library/Application Support/AC Shell/library`
+Library Settings: `~/Library/Application Support/AC Shell/settings`
+Application Settings, role (reader, editor), server url: `~/Library/Preferences/de.artcom.ACShell.plist`
