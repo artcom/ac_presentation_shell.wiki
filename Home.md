@@ -95,8 +95,8 @@ When you start ACShell the Setup Assistant will offer installation via Bonjour. 
 
 First quit ACShell (Cmd+Q). Then delete the following folders and files:
 
-`~/Library/Application Support/AC Shell`
-`~/Library/Preferences/de.artcom.ACShell.plist`
+- `~/Library/Application Support/AC Shell`
+- `~/Library/Preferences/de.artcom.ACShell.plist`
 
 To make OS X forget all ACShell settings open the terminal and enter the following command:
 
