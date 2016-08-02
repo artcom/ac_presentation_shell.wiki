@@ -22,7 +22,7 @@ To become a reader again:
 defaults write de.artcom.ACShell editingEnabled -bool false
 ```
 
-This setting will be stored in `~/Library/Preferences/de.artcom.ACShell`. Just in case you need to get rid of them.
+This setting will be stored in `~/Library/Preferences/de.artcom.ACShell.plist`. Just in case you need to get rid of them.
 
 ## Setup Your Presentation Server for Manual Configuration
 
