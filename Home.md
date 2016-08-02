@@ -87,6 +87,6 @@ When you start ACShell the Setup Assistant will offer installation via Bonjour. 
 
 ### Where is all information stored?
 
-Presentations: `~/Library/Application Support/AC Shell/library`
+Presentations: `~/Library/Application Support/AC Shell/acshell_library`
 Library Settings: `~/Library/Application Support/AC Shell/settings`
 Application Settings, role (reader, editor), server url: `~/Library/Preferences/de.artcom.ACShell.plist`
