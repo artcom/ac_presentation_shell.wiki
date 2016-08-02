@@ -10,7 +10,7 @@ This makes sure that all audio and video files that you have aded to the present
 
 ## Configure ACShell to run in editor mode
 
-An ACShell user is a "reader" by default. That means you can only synchronize presentations from the presentation server and view them in ACShell. The editor mode instead lets you add, edit and upload presentations from inside ACShell. If you need to be an editor, you will have to enter the following command in the terminal:
+An ACShell user is a _reader_ by default. That means you can only synchronize presentations from the presentation server and view them in ACShell. The editor mode instead lets you add, edit and upload presentations from inside ACShell. If you need to be an _editor_, you will have to enter the following command in the terminal:
 
 ```sh
 $ defaults write de.artcom.ACShell editingEnabled -bool true
