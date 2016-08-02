@@ -13,13 +13,13 @@ This makes sure that all audio and video files that you have aded to the present
 An ACShell user is a _reader_ by default. That means you can only synchronize presentations from the presentation server and view them in ACShell. The editor mode instead lets you add, edit and upload presentations from inside ACShell. If you need to be an _editor_, you will have to enter the following command in the terminal:
 
 ```sh
-$ defaults write de.artcom.ACShell editingEnabled -bool true
+defaults write de.artcom.ACShell editingEnabled -bool true
 ```
 
 To become a reader again:
 
 ```sh
-$ defaults write de.artcom.ACShell editingEnabled -bool false
+defaults write de.artcom.ACShell editingEnabled -bool false
 ```
 
 This setting will be stored in `~/Library/Preferences/de.artcom.ACShell`. Just in case you need to get rid of them.
@@ -90,6 +90,19 @@ When you start ACShell the Setup Assistant will offer installation via Bonjour. 
 - Presentations: `~/Library/Application Support/AC Shell/acshell_library`
 - Library Settings: `~/Library/Application Support/AC Shell/settings`
 - Application settings, roles, server uri: `~/Library/Preferences/de.artcom.ACShell.plist`
+
+### How can I reset the application completely?
+
+First quit ACShell (Cmd+Q). Then delete the following folders and files:
+
+`~/Library/Application Support/AC Shell`
+`~/Library/Preferences/de.artcom.ACShell.plist`
+
+To make OS X forget all ACShell settings open the terminal and enter the following command:
+
+```sh
+defaults read de.artcom.ACShell
+```
 
 ## Known Issues
 
