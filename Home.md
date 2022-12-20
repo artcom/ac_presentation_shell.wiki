@@ -101,7 +101,7 @@ First quit ACShell (Cmd+Q). Then delete the following folders and files:
 To make OS X forget all ACShell settings open the terminal and enter the following command:
 
 ```sh
-defaults read de.artcom.ACShell
+defaults delete de.artcom.ACShell
 ```
 
 ## Known Issues
