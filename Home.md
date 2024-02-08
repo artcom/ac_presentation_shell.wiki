@@ -8,6 +8,10 @@ For best results the Keynotes managed with ACShell should be created with these 
 
 This makes sure that all audio and video files that you have aded to the presentation will be synchronized and wont be missing on an other user's computer.
 
+**File** --> **Advanced** --> **Change File Type** --> **Package**
+
+This makes sure that presentations are synchronized as one file.
+
 ## Configure ACShell to run in editor mode
 
 An ACShell user is a _reader_ by default. That means you can only synchronize presentations from the presentation server and view them in ACShell. The editor mode instead lets you add, edit and upload presentations from inside ACShell. If you need to be an _editor_, you will have to enter the following command in the terminal:
