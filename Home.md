@@ -8,7 +8,7 @@ For best results the Keynotes managed with ACShell should be created with these 
 
 This makes sure that all audio and video files that you have aded to the presentation will be synchronized and wont be missing on an other user's computer.
 
-**File** --> **Advanced** --> **Change File Type** --> **Package**
+**File** --> **Advanced** --> **Change File Type** --> **Single File**
 
 This makes sure that presentations are synchronized as one file.
 
